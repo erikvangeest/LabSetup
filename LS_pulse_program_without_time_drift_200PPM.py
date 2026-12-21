@@ -391,23 +391,22 @@ def perform_loop(loop_config):
 
 # # new schudule for 0.1% ethylene gas in tank
 # loop_schedule = [
-#     {'duration': 2, 'MFC1_value': 50, 'MFC2_value': 100},  # 200 ppm
-#     {'duration': 9999, 'MFC1_value': 0,    'MFC2_value': 150},  # final baseline
+#   {'duration': 4, 'MFC1_value': 25, 'MFC2_value': 100},  # 200 ppm
+#   {'duration': 9999, 'MFC1_value': 0,    'MFC2_value': 150},  # final baseline
 # ]
 
-# new schedule for 0.1% ethylene gas in tank
+# # new schedule for 0.1% ethylene gas in tank
 loop_schedule = [
-    {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},  # baseline
-    {'duration': 1, 'MFC1_value': 2.04,  'MFC2_value': 100}, # 20 ppm
-    {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
-    {'duration': 1, 'MFC1_value': 5.26,    'MFC2_value': 100}, # 50 ppm
-    {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
-    {'duration': 1, 'MFC1_value': 11.11,   'MFC2_value': 100}, # 100 ppm
-    {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
-    {'duration': 1, 'MFC1_value': 17.65,   'MFC2_value': 100}, # 150 ppm
-    {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
-    {'duration': 1, 'MFC1_value': 25,   'MFC2_value': 100}, # 200 ppm
-    {'duration': 9999, 'MFC1_value': 0,    'MFC2_value': 100},  # final baseline
+     {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},  # baseline
+     {'duration': 1, 'MFC1_value': 2.04,  'MFC2_value': 100}, # 20 ppm
+     {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
+     {'duration': 1, 'MFC1_value': 5.26,    'MFC2_value': 100}, # 50 ppm
+     {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
+     {'duration': 1, 'MFC1_value': 11.11,   'MFC2_value': 100}, # 100 ppm
+     {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
+     {'duration': 1, 'MFC1_value': 17.65,   'MFC2_value': 100}, # 150 ppm
+     {'duration': 1, 'MFC1_value': 0,    'MFC2_value': 100},
+     {'duration': 1, 'MFC1_value': 25,   'MFC2_value': 100}, # 200 ppm
 ]
 
 
